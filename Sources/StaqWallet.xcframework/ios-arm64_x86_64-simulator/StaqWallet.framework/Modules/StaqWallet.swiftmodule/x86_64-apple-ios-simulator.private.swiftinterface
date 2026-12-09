@@ -1,7 +1,7 @@
 // swift-interface-format-version: 1.0
-// swift-compiler-version: Apple Swift version 6.4 effective-5.10 (swiftlang-6.4.0.34.1 clang-2100.3.34.1)
-// swift-module-flags: -target x86_64-apple-ios16.0-simulator -enable-objc-interop -enable-library-evolution -language-mode 5 -Osize -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name StaqWallet
-// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.4
+// swift-compiler-version: Apple Swift version 6.4.2 effective-5.10 (swiftlang-6.4.2.1.9 clang-2100.4.1.1)
+// swift-module-flags: -target x86_64-apple-ios16.0-simulator -enable-objc-interop -enable-library-evolution -language-mode 5 -Onone -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name StaqWallet
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.4.2
 import AVFoundation
 import SystemConfiguration.CaptiveNetwork
 import Combine
@@ -9,7 +9,7 @@ import DeveloperToolsSupport
 import DocumentReader
 import FaceSDK
 import Foundation
-import LocalAuthentication
+@preconcurrency import LocalAuthentication
 import Network
 import NetworkExtension
 import PassKit
@@ -19,6 +19,7 @@ import SwiftUI
 import SystemConfiguration
 import TrustlessSDK
 import UIKit
+import UniformTypeIdentifiers
 @preconcurrency import WebKit
 import _Concurrency
 import _PassKit_SwiftUI
@@ -80,12 +81,17 @@ extension TrustlessSDK::AccountTransaction : @retroactive Swift::Identifiable, @
 
 
 
+
+
+
 public enum StaqWalletPayError : Foundation::LocalizedError {
   case notInitialized
   case unauthorizedAccess
   case idTokenExpired
+  case localAuthenticationRequired
   case walletDoesNotExist
   case server(_: Swift::String)
+  case devicePasscodeNotSet
   case unknown
   public var errorDescription: Swift::String? {
     get
@@ -191,17 +197,8 @@ public enum StaqWalletLanguage : Swift::String {
     get
   }
 }
-public enum StaqWalletEnvironment {
-  case development
-  case production
-  public static func == (a: StaqWallet::StaqWalletEnvironment, b: StaqWallet::StaqWalletEnvironment) -> Swift::Bool
-  public func hash(into hasher: inout Swift::Hasher)
-  public var hashValue: Swift::Int {
-    get
-  }
-}
 public struct StaqWalletConfig {
-  public init(merchantIdentifier: Swift::String, language: StaqWallet::StaqWalletLanguage, walletEnv: StaqWallet::StaqWalletEnvironment = .production)
+  public init(merchantIdentifier: Swift::String, language: StaqWallet::StaqWalletLanguage, debugLogging: Swift::Bool = false)
 }
 public struct StaqWalletUser : Swift::Hashable, Swift::Equatable {
   public enum UserType : Swift::String {
@@ -231,16 +228,12 @@ public struct StaqWalletUser : Swift::Hashable, Swift::Equatable {
 
 
 
-
-
 extension StaqWallet::StaqWalletDetails.StaqWallet::WalletSourceType : Swift::Equatable {}
 extension StaqWallet::StaqWalletDetails.StaqWallet::WalletSourceType : Swift::Hashable {}
 extension StaqWallet::StaqWalletDetails.StaqWallet::WalletSourceType : Swift::RawRepresentable {}
 extension StaqWallet::StaqWalletLanguage : Swift::Equatable {}
 extension StaqWallet::StaqWalletLanguage : Swift::Hashable {}
 extension StaqWallet::StaqWalletLanguage : Swift::RawRepresentable {}
-extension StaqWallet::StaqWalletEnvironment : Swift::Equatable {}
-extension StaqWallet::StaqWalletEnvironment : Swift::Hashable {}
 extension StaqWallet::StaqWalletUser.StaqWallet::UserType : Swift::Equatable {}
 extension StaqWallet::StaqWalletUser.StaqWallet::UserType : Swift::Hashable {}
 extension StaqWallet::StaqWalletUser.StaqWallet::UserType : Swift::RawRepresentable {}

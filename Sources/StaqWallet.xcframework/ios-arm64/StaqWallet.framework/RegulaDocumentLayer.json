@@ -38,6 +38,23 @@
                     "bottom": 8
                 }
             }
+        },
+        {
+            "button": {
+                "title": "",
+                "tag": 1001,
+                "enabled": true,
+                "alpha": 1,
+                "backLayer": 0,
+                "fontColor": "#FF000000",
+                "background": "#00FFFFFF",
+                "margin": { "start": 0 },
+                "position": { "v": 0.15 },
+                "image": {
+                    "placement": "start",
+                    "padding": 0
+                }
+            }
         }
     ]
 }

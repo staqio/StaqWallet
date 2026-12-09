@@ -6,11 +6,11 @@
 	<dict>
 		<key>Assets.car</key>
 		<data>
-		i3xWhmEriqIfOXFBTJ7ULNxDzgo=
+		EGII0SM3LpbSNZGLuPzBjxAytno=
 		</data>
 		<key>Headers/StaqWallet-Swift.h</key>
 		<data>
-		NRWgBXKbUqyvlvjADElORT0ONDI=
+		+H3qK4wK82ZEnqa4Yn6xXgyZP7A=
 		</data>
 		<key>Headers/StaqWallet.h</key>
 		<data>
@@ -46,7 +46,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		+j+h8p13Gt7yN6IiqmU4a7574Yg=
+		0pw49WDbcLj3V0xx92MVFPV7Ko8=
 		</data>
 		<key>Inter-Regular.ttf</key>
 		<data>
@@ -54,23 +54,23 @@
 		</data>
 		<key>Modules/StaqWallet.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		okoklisFelHUl+2Df8aX45thVjc=
+		jHU4ONgjIN+QqYKyKWPNgqT0fO4=
 		</data>
 		<key>Modules/StaqWallet.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		6oHotakiIVatfDSmv/A38TM1EXA=
+		0Vji0afAPEorM8QJPcbE7e3rmO8=
 		</data>
 		<key>Modules/StaqWallet.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
-		lala/82P+5K5/5KUOSq097+77cI=
+		ODjL/23ejTL6enaXpOif8vmPymY=
 		</data>
 		<key>Modules/StaqWallet.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		6oHotakiIVatfDSmv/A38TM1EXA=
+		0Vji0afAPEorM8QJPcbE7e3rmO8=
 		</data>
 		<key>Modules/StaqWallet.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<data>
-		K1r9C/7bRiVZAOiAwrPbU+byUQ0=
+		lVluEHYG7l0aoZCei60hxrExI+Q=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -78,7 +78,7 @@
 		</data>
 		<key>RegulaDocumentLayer.json</key>
 		<data>
-		MiUn3fXfH8p1heZtgKpPTwKti+M=
+		yMOXjxM0wQbj+CvbI67X0JMeXXE=
 		</data>
 		<key>RegulaFaceLayer.json</key>
 		<data>
@@ -106,7 +106,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			TNa1Jb1kVEoEsKgNHaYb7SkSZLk=
+			Ylc3QAOF/Jkt+i/YxGlfnd8vQvU=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -137,7 +137,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			pRl9u7LMcau3lgn3tNeeR6JXlmw=
+			XInJvBNme7KMloMPz4hdveg+Gb8=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -157,14 +157,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			UFhMYrrbQrIB2UZHIj8baDJcnQPez7UXdI56sAxFcyk=
+			fG/g02KaGesu71DMS0/Cp52TEb7pGS0FW7FPiVLzy+E=
 			</data>
 		</dict>
 		<key>Headers/StaqWallet-Swift.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			0ybSImCYY+sQ8A4V1kakliawy5EuKJxVtjbVLR7sTnE=
+			GveZ4ZbO/vBDundDrNGp48VHi/mRiQbUnkOqzj1UJDA=
 			</data>
 		</dict>
 		<key>Headers/StaqWallet.h</key>
@@ -234,35 +234,35 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			hmGopStIiKyGPaPyjZxP+Cf9Z6iw6rXNYVlLQoK6l+o=
+			/L1JpUDQvT1OIZjW2t+w+QtA0z61zMquqApIrj1whWM=
 			</data>
 		</dict>
 		<key>Modules/StaqWallet.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			EKKWcTzigyx63bCE8dSook9rwTHeqOYi+yXANXWb440=
+			wIVIhW2jkBNJOvGHuV/ueOSCcZvUktNL/A5ruc1DaDc=
 			</data>
 		</dict>
 		<key>Modules/StaqWallet.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			hh0DG+hVDNEJDolkugF8CaOUL5MDYzdRBUFjoYPTs70=
+			qLjjFHmNGM0aRzfni2qKn3XROtEhKWTNLqWrKaYuDA0=
 			</data>
 		</dict>
 		<key>Modules/StaqWallet.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			EKKWcTzigyx63bCE8dSook9rwTHeqOYi+yXANXWb440=
+			wIVIhW2jkBNJOvGHuV/ueOSCcZvUktNL/A5ruc1DaDc=
 			</data>
 		</dict>
 		<key>Modules/StaqWallet.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			6eIVNbNBMszFDVRAo1FK4v2o7yFgL2N8pe+Fn79OEwc=
+			pWcOB6tDHb8I3EXUe56ZJM5q13N/vH1r4FkN1hVf+Fo=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
@@ -276,7 +276,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			HM9UpLDlHc2jEcdNpg4YGEV13M9ojiMKjDXcgIc6pN0=
+			f2Yer7L+MnuTFIGLtkZSvj/+qEIEdJvzp089kEY7OOQ=
 			</data>
 		</dict>
 		<key>RegulaFaceLayer.json</key>
@@ -308,7 +308,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			OZ5+rIl7hzbppK3IjSeZNkNJ/xhEGExNbCObohtGO7s=
+			uwZgW+wrspMJh8ncozlnEW8wPMI5UH03e1DmrPTPCKk=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -342,7 +342,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			SefO8Z/mnj1Q+BVWFnwpbcPfIrhyb7QsX8VHZ5eIUlk=
+			FC9kKu0a5qNYjgdTwTxeRqR7zO/dqQanxgUTBTBGGOo=
 			</data>
 			<key>optional</key>
 			<true/>
