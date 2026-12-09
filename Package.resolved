@@ -1,13 +1,13 @@
 {
-  "originHash" : "d66a56f0ce98a7b0cf28ecec51dd502867bc59dd84dde690cdd082cec4940ad7",
+  "originHash" : "401ec4ae4df78804c9c265ec1c1f6b9a378390922d21d4d810e9f3f310460636",
   "pins" : [
     {
       "identity" : "documentreader-swift-package",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/regulaforensics/DocumentReader-Swift-Package",
       "state" : {
-        "revision" : "c31d2ad8ba93067334448faec6822b35d7d5e053",
-        "version" : "9.1.5702"
+        "revision" : "16b112ebf7bcc4d4f1cd39656a59a2a32eb0fb5d",
+        "version" : "9.9.7126"
       }
     },
     {
@@ -15,8 +15,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/regulaforensics/DocumentReaderBounds-Swift-Package",
       "state" : {
-        "revision" : "4667c53195c0b7f4ee3f1d0532f3ab6ff4fc8ccc",
-        "version" : "9.1.15608"
+        "revision" : "98b0f6543dc88ca93ccb72161d4b44549e7ad541",
+        "version" : "9.9.21000"
       }
     },
     {
@@ -24,8 +24,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/regulaforensics/FaceCoreBasic-Swift-Package",
       "state" : {
-        "revision" : "efbd912cfc3d823ccc25ee623e26769ef21401c8",
-        "version" : "7.2.1622"
+        "revision" : "7847cab1dafdcf97ad673dd8793e14125942a245",
+        "version" : "8.4.2746"
       }
     },
     {
@@ -33,8 +33,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/regulaforensics/FaceSDK-Swift-Package",
       "state" : {
-        "revision" : "9d657accbdd0e6f05554daddbfb1e3845f16fff8",
-        "version" : "7.2.3526"
+        "revision" : "2c7933c7d163bd980a07425b00668face88f7145",
+        "version" : "8.4.5062"
       }
     },
     {
@@ -42,8 +42,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/regulaforensics/RegulaCommon-Swift-Package.git",
       "state" : {
-        "revision" : "59c0d6cf6260a839ec4718e135c95cad7be769a7",
-        "version" : "9.1.1844"
+        "revision" : "419d58108801222fc84434f6aae30486749a1e61",
+        "version" : "9.9.2925"
       }
     },
     {
@@ -51,8 +51,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/staqio/TrustlessSDK",
       "state" : {
-        "revision" : "7c15d6a5ce4df9a6d519efee2080ee24d2f573e3",
-        "version" : "1.2.0"
+        "revision" : "408e5ab19f2616ea1c65555afbf7686a39100350",
+        "version" : "2.0.0-beta.1"
       }
     }
   ],
