@@ -1,6 +1,51 @@
 # Changelog
 
+## [6.0.0-beta.2]
+
+### Changed
+
+- On the Card screen, Withdraw and Top-up stay available while the card is frozen: freezing the card blocks only card payments. Before, both were disabled until the card was unfrozen.
+- After the user accepts the Terms of the Tier 2 onboarding, the wallet waits on the Terms screen for up to a minute for the visa check to finish, then moves straight to the next step, such as the passport scan. If the check takes longer, the wallet shows the We are verifying your data screen. The Terms screen can't be closed while the wallet waits. Before, the wallet always showed the We are verifying your data screen and moved on only at the next status check, which ran every 20 seconds.
+- The onboarding suspended screen has a Close button that closes the wallet, and its Return button checks the user's status with the backend again. Before, the screen had no Close button, and Return relied on the cached suspended status.
+
+### Fixed
+
+- When a Tier 0 wallet upgrades through Tier 1 local onboarding, a pending Nafath verification opens the processing screen once the user has started Nafath, and a failed verification shows the retry sheet instead of staying on the loading screen.
+- In Tier 1 local onboarding, including a Tier 0 wallet's upgrade, a Nafath verification that fails again after the user taps Retry shows the retry sheet again. Before, the wallet ignored the second failure and kept waiting.
+- On the Nafath prompt, Confirm Card PIN and Activate Card screens, tapping Continue again while the first submission is still in progress no longer sends a duplicate request.
+- If the session has already ended when the user accepts the Terms of the Tier 2 onboarding, the wallet ends the session and closes, invoking `onClose`, like on the other screens. Before, nothing happened.
+- The first line of the Arabic Terms & Conditions reads "للأفراد". Before, the word was misspelled as "لألفراد".
+- The Arabic Terms & Conditions text reads right to left with joined letters. Before, the letters of each line were drawn left to right and unjoined.
+- After the user records the identity verification video, its playback is mirrored like the camera view during the recording, so it no longer looks flipped. The uploaded video is unchanged.
+- When a new user, or a user confirming the login on a new device, enters a wrong code on the Code Verification screen, the code fields turn red and the Incorrect Code sheet appears. Before, the wallet showed the backend's message in an Oops! sheet.
+- When the wallet cannot start a session, for example because the backend rejects the Host app's `idToken` or cannot be reached, it shows a full-screen error with Try Again and Close. Try Again starts the session again with the same `idToken`; Close closes the wallet, so `onClose` runs and the Host app can open it again with a fresh `idToken`. Before, the wallet stayed on the loading screen.
+- The Card screen stays in place on every iPhone: it no longer scrolls, and pulling down still refreshes it. Before, its content scrolled.
+- On iOS 26, the Card screen no longer shows the system's scroll edge band behind its header.
+- After the user activates the card, the Card screen shows the activated card right away. Before, it could keep showing the card as not activated until it refreshed.
+- A frozen card shows a snowflake on the card instead of a lock, and the frozen overlay also shows after the wallet is reopened or refreshed. Before, it showed only right after the user froze the card.
+- The Freeze my card, Unfreeze Card and Log out buttons in their confirmation sheets have an arrow, like the rest of the wallet. The Unfreeze Card button no longer ends with a question mark.
+- The We Are Processing Your Data sheet on the Card screen shows its whole description, including with Display Zoom or a larger text size, and scrolls when the description doesn't fit on the screen. Before, the description could be cut off with an ellipsis.
+- On the Card screen, the transactions section is labeled Recent Transactions (الحركات الأخيرة in Arabic). Before, it read Transactions.
+- The Card screen shows only the latest four transactions, like the Tier 1 home screen. Before, it showed every transaction.
+- The card's Transaction History and the Tier 1 Transactions screen show the latest 30 transactions and load the next 30 when the user scrolls to the end. Before, Transaction History showed every transaction at once, and the Tier 1 Transactions screen showed only the latest 15.
+- Every transaction list of the card and the Tier 1 wallet is ordered from newest to oldest. Before, the Card screen and Transaction History kept the order of the backend response.
+- Transaction rows show the date and the 24-hour time, such as 26 Mar 2025 • 13:13, and Today • 13:13 or Yesterday • 13:13 for recent transactions. This applies to the card and to the Tier 1 wallet, including the Tier 1 home screen and Transactions screen. Before, the Tier 1 rows always showed the full date, such as 26 March 2025, 1:13PM, and the card rows never showed Today or Yesterday.
+- On the Card screen and in Transaction History, transaction amounts are black for money in and money out. Before, money in was green and money out red.
+- Pulling down on the card's Transaction History reloads the transactions and shows the latest 30, and the Card screen then shows the latest four of the new list. If loading fails, the list stays as it was and the wallet shows the error. Before, pulling down did nothing.
+- The Tier 1 home screen refreshes when the Transactions screen finds that the latest four transactions changed, including when a list of fewer than four gains or loses a transaction.
+- The Card screen, Transaction History and `StaqWalletPay.getWallet(forUser:)` for a card wallet include card transactions made after midnight while the Host app stays open. Before, they included transactions only up to the day the SDK first loaded them, until the Host app restarted.
+- The card's full transactions list, opened with See All, is titled Transaction History (سجل الحركات in Arabic). Before, it read History.
+- The card's transaction details screen is titled Transaction Details (تفاصيل الحركة in Arabic), like the Tier 1 wallet. Before, it read Transaction (عملية).
+- The card's transaction details show the date as month and day with the time, such as December 12, at 11:12PM, or Today or Yesterday for recent transactions, the amount in black for money in and money out, and a light grey Report this transaction button. Before, the date included the year, the amount was green or red, and the button was black.
+- On the card's Top-up screen, the Bank Transfer option shows the design's bank transfer icon again. Before, it showed the bank building icon of the Tier 1 wallet.
+- The Receiver Account Information screen of the card top-up matches the design: the button reads Done, the IBAN is shown in groups of four (the copy button still copies it without spaces), and the note under it has the new wording and icon.
+- On the card's Withdraw amount screen, the IBAN field is labeled Refund IBAN, and the Total withdraw field shows the Saudi Riyal symbol and a 0.00 placeholder, like the Tier 1 wallet. Before, the field read Transfer to account and the amount field was empty.
+- On the card's Withdraw screen, the three steps show the design's card-with-arrow icon. Before, they showed a plain card.
+- The card's Withdraw Confirmation screen matches the design: it is titled Withdraw Confirmation, and a Payment Summary shows the card and the refund account as two steps, then the receiving amount, the fees and the total, and the note "Funds will be received within 10 minutes." in English and Arabic. Before, it was titled Withdraw Confirm, headed Withdraw Details, listed the card and the account without the two steps, and the Arabic note said international transfers take 3–5 days.
+
 ## [6.0.0-beta.1]
+
+This beta is a Development build. Its entries about the production backend, public-key pinning and the device security checks describe the 6.0.0 release, not this beta.
 
 ### Added
 

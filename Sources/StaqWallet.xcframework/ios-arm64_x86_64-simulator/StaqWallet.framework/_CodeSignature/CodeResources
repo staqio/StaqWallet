@@ -6,7 +6,7 @@
 	<dict>
 		<key>Assets.car</key>
 		<data>
-		EGII0SM3LpbSNZGLuPzBjxAytno=
+		uEqT4HDlQ4Ka7I3NENnqfGjRAw4=
 		</data>
 		<key>Headers/StaqWallet-Swift.h</key>
 		<data>
@@ -46,7 +46,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		dLxiLZsgfhXgwBBx0GaeJyucHSI=
+		xFh4pmXDgS0rwLUMhWBNMsDx7ds=
 		</data>
 		<key>Inter-Regular.ttf</key>
 		<data>
@@ -54,43 +54,43 @@
 		</data>
 		<key>Modules/StaqWallet.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		c1CQwEEyxcpMcIDioCh08pZH/Lg=
+		akK/lA8gl7oI466PN90wuY0mjx0=
 		</data>
 		<key>Modules/StaqWallet.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		AXXsdPrm1zJRfJoJdVlvHItknD0=
+		bjNvjNRkY9KvW8D1mgrRV0bFgeA=
 		</data>
 		<key>Modules/StaqWallet.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		4LdJf5FHSPS5nfd5Kj2vUsdlzVI=
+		s5sKyryXmms8Q9AjnUsV9Y6c3eo=
 		</data>
 		<key>Modules/StaqWallet.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		AXXsdPrm1zJRfJoJdVlvHItknD0=
+		bjNvjNRkY9KvW8D1mgrRV0bFgeA=
 		</data>
 		<key>Modules/StaqWallet.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		1eJc7aaRhkVRi1JnGNc/nrJaUsg=
+		O3rFfGshuayFVCk3lgD2NnYKxNQ=
 		</data>
 		<key>Modules/StaqWallet.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		c1CQwEEyxcpMcIDioCh08pZH/Lg=
+		akK/lA8gl7oI466PN90wuY0mjx0=
 		</data>
 		<key>Modules/StaqWallet.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		vF7f92PgVDWvFnsHe0MkgkY4/Gg=
+		0tzbSAijT/ax3IWKxilDzGtcoQ4=
 		</data>
 		<key>Modules/StaqWallet.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		4mOj6gRPHbSOMdAUdIRvIPzwkk4=
+		krQLAEa8AfgcAhFfbkGSef/Vyq4=
 		</data>
 		<key>Modules/StaqWallet.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		vF7f92PgVDWvFnsHe0MkgkY4/Gg=
+		0tzbSAijT/ax3IWKxilDzGtcoQ4=
 		</data>
 		<key>Modules/StaqWallet.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		4KuZuqLy6LYFYlvPjM5C0onzikU=
+		i+OLC3Eh8cq+xUoN0rUnSTRQ4iI=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -126,7 +126,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			Ylc3QAOF/Jkt+i/YxGlfnd8vQvU=
+			j7CkUE1Eng1nc5zPFibSrINCLkQ=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -157,7 +157,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			XInJvBNme7KMloMPz4hdveg+Gb8=
+			krcDlIss7m92h5PcEHdpu+1IFNY=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -177,7 +177,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			fG/g02KaGesu71DMS0/Cp52TEb7pGS0FW7FPiVLzy+E=
+			N9ykc6MeK8m3WQVgn8icKo9/k4YKQYMl3cTKLFqtHMo=
 			</data>
 		</dict>
 		<key>Headers/StaqWallet-Swift.h</key>
@@ -254,70 +254,70 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			nkACjsGhRws9ZUtwV/Ae6JH4lZvjFq2+39s+lL4QhJc=
+			YfgXr0+vyG5qOltTOSF4C3ppUsKHLByLaKsWR0qzNZA=
 			</data>
 		</dict>
 		<key>Modules/StaqWallet.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			2V7NmPJvYxkfsnoyfiLKr4QUmue4JZa1YXWPO7SkOFQ=
+			c5gAuUaPB9+Vq1ZD8iKuMP+/e9E/lfL5Ju1v7luD0AQ=
 			</data>
 		</dict>
 		<key>Modules/StaqWallet.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			bNVDRR8VLwKTEfP/GXzAaBwIH5Hbxj2dgw+VB9N3btc=
+			fSEprAnP+sTDX1xv074irMfy3TOBZTmUK1YadESyfHI=
 			</data>
 		</dict>
 		<key>Modules/StaqWallet.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			2V7NmPJvYxkfsnoyfiLKr4QUmue4JZa1YXWPO7SkOFQ=
+			c5gAuUaPB9+Vq1ZD8iKuMP+/e9E/lfL5Ju1v7luD0AQ=
 			</data>
 		</dict>
 		<key>Modules/StaqWallet.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			w2yxETQo/Q+uCI5h0zAw+Bhvhf/tZ+FwAihsY3ziYos=
+			IYPGRpilCTE7BSCCFuFhR8asCDgQoPpF38e5jCG3xC4=
 			</data>
 		</dict>
 		<key>Modules/StaqWallet.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			nkACjsGhRws9ZUtwV/Ae6JH4lZvjFq2+39s+lL4QhJc=
+			YfgXr0+vyG5qOltTOSF4C3ppUsKHLByLaKsWR0qzNZA=
 			</data>
 		</dict>
 		<key>Modules/StaqWallet.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			cTv+1Wh2pz4SnNv58D/iLmSEVFbg6+Oqn28qMNG8KxI=
+			sSbALi90fD/26c6TnjHvKuLJcJG0itoAVAjmuBXJiUw=
 			</data>
 		</dict>
 		<key>Modules/StaqWallet.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			rKsuw635emUIyLPp+TonhMhRl+yG5ufqDxL6ljMwWc4=
+			7Gl5O7Tdxw5FzGBYMmqcVLHZ4PX3yjs08YuNT42YxZs=
 			</data>
 		</dict>
 		<key>Modules/StaqWallet.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			cTv+1Wh2pz4SnNv58D/iLmSEVFbg6+Oqn28qMNG8KxI=
+			sSbALi90fD/26c6TnjHvKuLJcJG0itoAVAjmuBXJiUw=
 			</data>
 		</dict>
 		<key>Modules/StaqWallet.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			eNHkt7lnIU+Tnl5MKpd6mEem6oLRnUhmTLWOefyoQvI=
+			n5+P62qtilSi9MzVpfO1m7tO5TpiDYw+DIWp4+tWvwc=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
@@ -363,7 +363,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			uwZgW+wrspMJh8ncozlnEW8wPMI5UH03e1DmrPTPCKk=
+			deNdLviMTn28xrJFPBfAnN4NR/doQtfpNsZlPKZ3NYI=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -397,7 +397,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			FC9kKu0a5qNYjgdTwTxeRqR7zO/dqQanxgUTBTBGGOo=
+			Vz8CCAV9Ra2UM8lsciCItHuLtZcSROELwT5DGMH+TTI=
 			</data>
 			<key>optional</key>
 			<true/>
