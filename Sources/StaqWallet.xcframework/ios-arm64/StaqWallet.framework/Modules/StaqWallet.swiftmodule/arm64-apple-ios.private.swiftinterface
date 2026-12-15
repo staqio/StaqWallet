@@ -12,6 +12,7 @@ import Foundation
 @preconcurrency import LocalAuthentication
 import Network
 import NetworkExtension
+import ObjectiveC
 import PassKit
 @_exported import StaqWallet
 import Swift
@@ -59,6 +60,7 @@ extension TrustlessSDK::AccountTransaction : @retroactive Swift::Identifiable, @
     get
   }
 }
+
 
 
 
@@ -221,6 +223,7 @@ public struct StaqWalletUser : Swift::Hashable, Swift::Equatable {
     get
   }
 }
+
 
 
 
